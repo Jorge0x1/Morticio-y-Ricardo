@@ -1,0 +1,13 @@
+.card {
+    border: 1px solid black;
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 1rem;
+}
